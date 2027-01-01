@@ -30,6 +30,12 @@ nav a:hover,nav a[aria-current],.home:hover{text-decoration:underline;text-decor
 .lines{background:var(--pale);padding-block:2.6rem 2.2rem}
 .lines .intro{margin:.7rem 0 0}
 .chart{margin-top:2rem;display:grid;gap:1.6rem}
+.mp img{display:block;width:min(21rem,76vw);height:auto}
+.big{font:620 clamp(1.6rem,3.6vw,2.1rem)/1.15 Archivo,sans-serif;font-stretch:108%;letter-spacing:-.012em;margin:2rem 0 .9rem;max-width:none;text-wrap:balance}
+.about p{max-width:42rem}.visit{margin-top:.6rem}
+.logos{display:flex;flex-wrap:wrap;gap:1.4rem 3rem;align-items:center;margin:2rem 0 1.2rem}.logos img{height:5.5rem;width:auto;max-width:100%}
+.lines .funding{max-width:46rem;margin:0}
+@media (prefers-color-scheme:dark){.mp a,.logos{display:inline-flex;background:#fff;padding:1rem 1.2rem}}
 .row{display:grid;grid-template-columns:6.5rem 1fr;align-items:center}
 .track{position:relative;height:4.2rem}
 .seg{position:absolute;top:50%;height:.85rem;margin-top:-.425rem;background:var(--green);left:calc(var(--a)*1% + 4px);width:calc((var(--b) - var(--a))*1% - 8px)}
