@@ -31,7 +31,7 @@ nav a:hover,nav a[aria-current],.home:hover{text-decoration:underline;text-decor
 .lines .intro{margin:.7rem 0 0}
 .chart{margin-top:2rem;display:grid;gap:1.6rem}
 .mp img{display:block;width:min(21rem,76vw);height:auto}
-.big{font:620 clamp(1.6rem,3.6vw,2.1rem)/1.15 Archivo,sans-serif;font-stretch:108%;letter-spacing:-.012em;margin:2rem 0 .9rem;max-width:none;text-wrap:balance}
+.lines .about{margin-top:1.9rem}
 .about p{max-width:42rem}.visit{margin-top:.6rem}
 .logos{margin:2rem 0 1.2rem}.logos img{display:block;width:14rem;height:auto}
 .lines .funding{max-width:46rem;margin:0}
