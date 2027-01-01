@@ -33,9 +33,10 @@ nav a:hover,nav a[aria-current],.home:hover{text-decoration:underline;text-decor
 .mp img{display:block;width:min(21rem,76vw);height:auto}
 .big{font:620 clamp(1.6rem,3.6vw,2.1rem)/1.15 Archivo,sans-serif;font-stretch:108%;letter-spacing:-.012em;margin:2rem 0 .9rem;max-width:none;text-wrap:balance}
 .about p{max-width:42rem}.visit{margin-top:.6rem}
-.logos{display:flex;flex-wrap:wrap;gap:1.4rem 3rem;align-items:center;margin:2rem 0 1.2rem}.logos img{height:5.5rem;width:auto;max-width:100%}
+.logos{margin:2rem 0 1.2rem}.logos img{display:block;width:14rem;height:auto}
 .lines .funding{max-width:46rem;margin:0}
-@media (prefers-color-scheme:dark){.mp a,.logos{display:inline-flex;background:#fff;padding:1rem 1.2rem}}
+/* the project section keeps a light ground in dark mode, so that the logos always sit on it as designed */
+@media (prefers-color-scheme:dark){.lines{--ground:#fff;--ink:#16211e;--soft:#53625d;--green:#0c5a48;--pale:#e4ede9;--break:#d99a12;color:var(--ink)}}
 .row{display:grid;grid-template-columns:6.5rem 1fr;align-items:center}
 .track{position:relative;height:4.2rem}
 .seg{position:absolute;top:50%;height:.85rem;margin-top:-.425rem;background:var(--green);left:calc(var(--a)*1% + 4px);width:calc((var(--b) - var(--a))*1% - 8px)}
@@ -45,6 +46,7 @@ nav a:hover,nav a[aria-current],.home:hover{text-decoration:underline;text-decor
 .ev span{position:absolute;left:0;right:0;top:-.5rem}
 .ev.low span{top:auto;bottom:-.5rem}
 .ev[aria-pressed=true] span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.st{position:absolute;left:calc(var(--a)*1% + 4px);top:-.5rem;font-size:.95rem;color:var(--soft);font-variant-numeric:tabular-nums}
 .note{min-height:3.2em;margin:1.6rem 0 0;font-size:1.25rem;line-height:1.4;max-width:42rem}
 .note b{font-weight:600}
 
@@ -78,11 +80,13 @@ footer p{margin:0 0 .5rem;max-width:none}
  .cols{gap:2.6rem}
  section.wrap{padding-top:3.4rem}
  .yr{grid-template-columns:1fr;gap:.5rem}
+ .mp img{width:min(15rem,70vw)}
  /* time runs downwards on phones */
  .chart{grid-template-columns:repeat(3,1fr);gap:.5rem}
  .row{display:block}
  .track{height:27rem;margin-top:.9rem}
  .seg{top:calc(var(--a)*1% + 4px);height:calc((var(--b) - var(--a))*1% - 8px);left:0;width:.85rem;margin:0}
+ .st{top:calc(var(--a)*1%);left:2rem}
  .ev{top:calc(var(--a)*1%);left:-.5rem;width:100%;height:2rem;margin:-1rem 0 0;text-align:left}
  .ev.low{height:1.6rem;margin-top:-.2rem}
  .ev::before{left:0;top:50%;width:1.85rem;height:4px;margin:-2px 0 0}

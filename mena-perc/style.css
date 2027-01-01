@@ -44,7 +44,7 @@ details{margin-top:.4rem}summary{cursor:pointer;color:var(--green);font-size:1re
 summary:focus-visible{outline:3px solid var(--break);outline-offset:3px}
 details p{font-size:1.0625rem;max-width:42rem;margin-top:.3rem}
 .team{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1.3rem 2.5rem}
-.fund{display:flex;flex-wrap:wrap;gap:1.6rem 3.5rem;align-items:center}.fund img{height:6rem;width:auto;max-width:100%}
+.plate .fund img{width:14rem;height:auto}
 .fundtext{font-size:1rem;max-width:46rem;margin-top:1rem}
 .foot{margin-top:5rem;background:var(--pale)}.foot .wrap{padding-block:2.2rem}.foot p{max-width:46rem}
-@media (max-width:46rem){.two{grid-template-columns:1fr}section.wrap{padding-top:3.4rem}.fund img{height:5rem}}
+@media (max-width:46rem){.two{grid-template-columns:1fr}section.wrap{padding-top:3.4rem}.plate img{width:min(16rem,72vw)}}
